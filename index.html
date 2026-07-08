@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guia de Instalação do Ambiente C#</title>
+    <meta
+      name="description"
+      content="Guia de instalação do ambiente de desenvolvimento C# com instruções passo a passo para Windows."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <div class="brand">GUIA C#</div>
+        <div class="nav-links">
+          <a href="#objetivo">Objetivo</a>
+          <a href="#passos">Passos</a>
+          <a href="#verificacao">Verificação</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <p class="eyebrow">GUIA DE INSTALAÇÃO</p>
+        <h1>AMBIENTE DE DESENVOLVIMENTO C# NO WINDOWS</h1>
+        <p class="lead">
+          Todas as etapas para instalar o Visual Studio Code, Git Bash, .NET SDK e a
+          extensão C# Dev Kit, além da configuração do Git e da validação final.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#passos">VER PASSO A PASSO</a>
+          <a class="button button-outline" href="#verificacao">VALIDAR INSTALAÇÃO</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="info-grid" id="objetivo">
+        <article class="panel panel-large">
+          <p class="section-label">OBJETIVO</p>
+          <h2>Instalar as ferramentas essenciais para desenvolver em C# no Windows.</h2>
+          <p>
+            Este guia passo a passo cobre a instalação do Visual Studio Code, Git Bash,
+            .NET SDK e a extensão C# Dev Kit. Também inclui a configuração inicial
+            do Git para que o ambiente fique pronto para as aulas de Desenvolvimento de Sistemas.
+          </p>
+        </article>
+
+        <article class="panel">
+          <p class="section-label">REQUISITOS</p>
+          <ul class="check-list">
+            <li>Windows 10 ou Windows 11</li>
+            <li>Conexão com a internet</li>
+            <li>Permissão para instalar programas</li>
+          </ul>
+        </article>
+      </section>
+
+      <div class="stripe"></div>
+
+      <section class="section-intro" id="passos">
+        <p class="section-label">ORDEM DE INSTALAÇÃO</p>
+        <h2>Realize as instalações na sequência recomendada.</h2>
+        <p>
+          Para evitar problemas de dependência, siga a ordem: Visual Studio Code,
+          Git Bash, .NET SDK, C# Dev Kit, configuração do Git e verificação final.
+        </p>
+      </section>
+
+      <section class="guide-step" id="vscode">
+        <div class="guide-step-copy">
+          <span class="step-number">01</span>
+          <h3>Instalando o Visual Studio Code</h3>
+          <p class="step-text">
+            Acesse o site oficial do Visual Studio Code e clique em <strong>Windows</strong>
+            para baixar o instalador.
+          </p>
+          <a class="link-card" href="https://code.visualstudio.com/download" target="_blank" rel="noreferrer">https://code.visualstudio.com/download</a>
+          <div class="callout">
+            <strong>Importante:</strong> realize os downloads apenas pelos links oficiais.
+          </div>
+          <p class="step-text">
+            Execute o instalador e avance com <strong>Next</strong> até a tela
+            <strong>Select Additional Tasks</strong>. Confirme estas opções:
+          </p>
+          <ul>
+            <li>Add "Open with Code" (File Context Menu)</li>
+            <li>Add "Open with Code" (Directory Context Menu)</li>
+            <li>Register Code as an editor for supported file types</li>
+            <li>Add to PATH (recommended)</li>
+          </ul>
+          <p class="step-text">
+            Ao finalizar, abra o Visual Studio Code para verificar se ele inicia corretamente.
+          </p>
+        </div>
+        <figure>
+          <img src="img/vscode.png" alt="Instalação do Visual Studio Code" />
+          <figcaption>Imagem de instrução do Visual Studio Code.</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-step guide-step-reverse" id="gitbash">
+        <div class="guide-step-copy">
+          <span class="step-number">02</span>
+          <h3>Instalando o Git Bash</h3>
+          <p class="step-text">
+            Acesse o site oficial do Git e baixe o instalador <strong>Git for Windows/x64 Setup</strong>.
+          </p>
+          <a class="link-card" href="https://git-scm.com/install/windows" target="_blank" rel="noreferrer">https://git-scm.com/install/windows</a>
+          <p class="step-text">
+            Execute o instalador mantendo todas as opções padrão. Ao finalizar,
+            abra o <strong>Git Bash</strong> pelo Menu Iniciar.
+          </p>
+        </div>
+        <figure>
+          <img src="img/git_bash.png" alt="Instalação do Git Bash" />
+          <figcaption>Imagem de instrução do Git Bash.</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-step" id="dotnet">
+        <div class="guide-step-copy">
+          <span class="step-number">03</span>
+          <h3>Instalando o .NET SDK</h3>
+          <p class="step-text">
+            Acesse o site oficial da Microsoft e clique em <strong>Baixar o SDK do .NET x64</strong>.
+          </p>
+          <a class="link-card" href="https://dotnet.microsoft.com/pt-br/download" target="_blank" rel="noreferrer">https://dotnet.microsoft.com/pt-br/download</a>
+          <p class="step-text">
+            Execute o instalador e aceite as opções padrão para concluir a instalação.
+          </p>
+        </div>
+        <figure>
+          <img src="img/dotnet.png" alt="Instalação do .NET SDK" />
+          <figcaption>Imagem de instrução do .NET SDK.</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-step guide-step-reverse" id="csharpdevkit">
+        <div class="guide-step-copy">
+          <span class="step-number">04</span>
+          <h3>Instalando a extensão C# Dev Kit</h3>
+          <p class="step-text">
+            Abra o Visual Studio Code e vá até a aba <strong>Extensions</strong> com
+            <strong>Ctrl + Shift + X</strong> ou clicando no ícone da barra lateral.
+          </p>
+          <p class="step-text">
+            Pesquise por <code>C# Dev Kit</code> e instale a extensão publicada pela <strong>Microsoft</strong>.
+          </p>
+          <p class="step-text">
+            Caso o VS Code solicite reiniciar, confirme a reinicialização.
+          </p>
+        </div>
+        <figure>
+            <img src="img/extensao_vscode.png" alt="Instalação da extensão C# Dev Kit" />
+          <figcaption>Instalação da extensão C# Dev Kit.</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-step" id="gitconfig">
+        <div class="guide-step-copy">
+          <span class="step-number">05</span>
+          <h3>Configuração inicial do Git</h3>
+          <p class="step-text">
+            Abra o Git Bash e execute os comandos abaixo, substituindo pelos seus dados:
+          </p>
+          <pre><code>git config --global user.name "Seu Nome Completo"
+git config --global user.email "seuemail@exemplo.com"</code></pre>
+          <p class="step-text">
+            Em seguida, verifique a configuração com:
+          </p>
+          <pre><code>git config --global --list</code></pre>
+          <p class="step-text">
+            Os campos <code>user.name</code> e <code>user.email</code> deverão aparecer na listagem.
+          </p>
+        </div>
+        <figure>
+          <img src="img/git_config.png" alt="Configuração de usuário do Git" />
+          <figcaption>Configuração de usuário do Git.</figcaption>
+        </figure>
+      </section>
+
+      <section class="guide-step guide-step-reverse" id="verificacao">
+        <div class="guide-step-copy">
+          <span class="step-number">06</span>
+          <h3>Verificando a instalação</h3>
+          <p class="step-text">
+            No Git Bash, execute os comandos abaixo. Se eles retornarem versões válidas,
+            o ambiente está pronto.
+          </p>
+          <pre><code>code --version
+git --version
+dotnet --version</code></pre>
+          <div class="callout">
+            Se qualquer comando não for reconhecido, revise a instalação e o PATH.
+          </div>
+        </div>
+        <figure>
+          <img src="img/validacao_final.png" alt="Verificação final do ambiente" />
+          <figcaption>Verificação final do ambiente.</figcaption>
+        </figure>
+      </section>
+
+      <section class="panel wide-panel checklist">
+        <p class="section-label">CHECKLIST</p>
+        <h2>Confirme antes da primeira aula</h2>
+        <ul class="check-list">
+          <li>Visual Studio Code instalado</li>
+          <li>Git Bash instalado</li>
+          <li>.NET SDK instalado</li>
+          <li>Extensão C# Dev Kit instalada</li>
+          <li>Git configurado (<code>user.name</code> e <code>user.email</code>)</li>
+          <li><code>code --version</code> executado com sucesso</li>
+          <li><code>git --version</code> executado com sucesso</li>
+          <li><code>dotnet --version</code> executado com sucesso</li>
+        </ul>
+        <p class="step-text">
+          Ambiente configurado! Seu computador está pronto para desenvolver aplicações em C# durante a disciplina.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Documentação base para uso na disciplina de Lógica de Programação do Curso Técnico em Desenvolvimento de Sistemas.</p>
+      <p>SENAI - SC</p>
+    </footer>
+  </body>
+</html>
