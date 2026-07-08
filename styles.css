@@ -256,12 +256,15 @@ figure figcaption {
 
 figure {
   margin: 0;
+  justify-self: end;
+  width: min(520px, 100%);
+  border: 1px solid var(--hairline);
 }
 
 figure img {
   width: 100%;
+  height: auto;
   display: block;
-  border: 1px solid var(--hairline);
 }
 
 .figure-placeholder {
